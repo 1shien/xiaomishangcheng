@@ -1,0 +1,245 @@
+/* 顶部广告 start */
+.header{
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    position: relative;
+}
+
+/*
+    面试常见的CSS问题：
+        1. 内容居中问题：一个大盒子中有个小盒子，如何让小盒子在大盒子中垂直和水平居中？
+            1. 弹性盒子模型
+            2. 定位
+            3. 表格
+*/
+
+.header img{
+    height: 120px;
+    position: absolute;
+    left: 50%;
+    transform:translateX(-50%);
+}
+/* 顶部广告 end */
+
+/* 黑色导航start */
+.black-nav{
+    width: 100%;
+    height: 40px;
+    line-height: 40px;
+    background-color: #333;
+    font-size: 12px;
+}
+.black-nav a{
+    color: #b0b0b0;
+}
+/* 将.black-nav .wrap改成.wrap，省去写.white-nav .wrap的css，共用同一个.wrap */
+.wrap{                        
+    width: 1226px;
+    margin: 0 auto;
+}
+.black-nav .wrap .black-nav-left{
+    float:left;
+    
+}
+.black-nav .wrap .black-nav-right{ 
+    float:right;
+
+}
+.black-nav .wrap li{
+    float: left;
+    position: relative;
+}
+.black-nav .wrap li span{
+    color: #424242;
+    margin: 0 3.6px;
+}
+.download{
+    width: 124px;
+    height: 0px;
+    background-color: #fff;
+    box-shadow: 0 1px 5px #aaaa;
+    position: absolute;
+    top: 40px;
+    left: 50%;
+    margin-left:  -62px; 
+    overflow: hidden;
+}
+.download img{
+    width: 90px;
+    margin: 18px auto 0;
+}
+.download p{
+    color: #333;
+    font: size 12px; 
+    line-height: 12px;
+}
+.black-nav-left li:hover>.download{
+    height: 148px;
+}
+.stri{
+    width: 0;
+    height: 0;
+    border-bottom:8px solid #fff;
+    border-left: 8px solid transparent;
+    border-right:8px solid transparent;
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    margin-left: -8px;
+    display: none;
+}
+.black-nav-left li:hover>.stri{
+    display: block;
+}
+
+.cart{
+    width: 120px;
+    height: 40px;
+    background-color: #424242;
+    margin-left: 25px;
+}
+.cart:hover{
+    background: #fff;
+}
+.cart:hover>a{
+    color: #ff6700;
+}
+.wrap ul li i{
+    font-style: normal;
+    margin-left: 8px;
+}
+.cart-list{
+    width: 316px;
+    height: 0px;
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+    position: absolute;
+    right: 0;
+    top: 40px;
+    color: #424242;
+    overflow: hidden;
+    line-height: 100px;
+}
+.cart:hover>.cart-list{
+    height: 100px;
+}
+/* 黑色导航end */
+
+/* 白色导航start */
+.white-nav{
+    width: 100%;
+    height: 100px;
+    background-color: #fff;
+    position: relative;
+}
+.logo{
+    width: 55px;
+    height: 55px;
+    background-color: #ff6700;
+    float: left;
+    margin-top: 22.5px;
+    overflow: hidden;
+    position: relative;
+    border-radius: 18px;
+}
+.logo>img{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0px;
+    transition: all 0.5s;
+
+}
+.mi-home{
+    left: -55px;
+}
+
+.mi-logo{
+    left: 0px;
+}
+.logo:hover>.mi-home {
+    left: 0px;
+}
+.logo:hover>.mi-logo{
+    left: 55px;
+}
+
+.nav-bar{
+    width:875px ;
+    height: 100px;
+    line-height: 100px;
+    float: left;
+}
+
+.search{
+    width:296px ;
+    height: 100px; 
+    float: right;
+}
+.nav-bar ul li{
+    float: left;
+}
+.nav-bar ul li a{
+    color: #333;
+    padding:0 10px ;
+}
+.nav-bar ul li a:hover{
+    color: #ff6700;
+}
+.nav-bar ul li img{
+    margin-top: 22.5px;
+}
+
+.search input{
+    /* 296-244=52 */
+    width: 244px;
+    height: 50px;
+    float: left;
+    border: 1px solid #e0e0e0;
+    box-sizing: border-box;
+    margin-top: 25px;
+    padding:0 10px ;
+    outline: none;
+    /* outline使得在输入内容时没有加黑边框 */
+    border-right: 0;
+
+}
+.search button{
+    width: 52px;
+    height: 50px;
+    float: right;
+    border: 1px solid #e0e0e0;
+    margin-top: 25px;
+}
+.search button:hover{
+    background: #ff6700;
+    color: #fff;
+}
+.nav-bar-list{
+    width: 100%;
+    height: 229px;
+    background: #fff;
+    border-top: 1px solid #eee;
+    box-shadow: 0 3px 4px rgba(0, 0, 0, 0.1);
+    position: absolute;
+    left: 0;
+    top: 100px;
+    display: none;
+}
+.nav-bar li:hover>.nav-bar-list{
+    display: block;
+}
+.nav-bar-list li{
+    line-height: normal;
+    border-right: 1px solid #eee;
+}
+.nav-bar-list li .name{
+    font-size: 12px;
+    color:#333 ;
+}
+.nav-bar-list li .price{
+    font-size: 12px;
+    color:#ff6700 ;
+}
+/* 白色导航end */
